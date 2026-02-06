@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="so">
+<head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Monthly Budget</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="signup.html">Logout</a></li>
+        </ul>
+    </nav>
+    <div class="container animate" style="padding: 40px 10%;">
+        <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:15px; margin-bottom:25px;">
+            <div class="card"><h3>Dakhli</h3><h2>$2000</h2></div>
+            <div class="card"><h3>Kharash</h3><h2 id="exp">$0</h2></div>
+            <div class="card"><h3>Haraaga</h3><h2 id="bal">$2000</h2></div>
+        </div>
+        <div class="card">
+            <input type="text" id="item" placeholder="Magaca kharashka">
+            <input type="number" id="price" placeholder="Qiimaha">
+            <button class="btn-neon" onclick="add()">Save Expense</button>
+            <ul id="list" style="margin-top:20px; list-style:none;"></ul>
+        </div>
+    </div>
+    <script src="mine.js"></script>
+</body>
+</html>

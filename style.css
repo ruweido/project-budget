@@ -1,0 +1,21 @@
+:root { --neon: #00ff88; --dark: #050505; --card: #111111; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: var(--dark); color: white; overflow-x: hidden; }
+
+/* Animation */
+@keyframes nuxNux { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0); } }
+.animate { animation: nuxNux 0.6s ease-out forwards; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; border-bottom: 1px solid #222; background: rgba(0,0,0,0.8); }
+.logo { font-size: 24px; font-weight: 900; color: var(--neon); text-shadow: 0 0 10px var(--neon); }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: #fff; text-decoration: none; font-size: 14px; transition: 0.3s; }
+.nav-links a:hover, .active { color: var(--neon); }
+
+/* UI Elements */
+.card { background: var(--card); border: 1px solid #222; padding: 25px; border-radius: 15px; margin-bottom: 20px; }
+.btn-neon { background: var(--neon); color: #000; border: none; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; width: 100%; transition: 0.3s; margin-top: 10px; }
+.btn-neon:hover { box-shadow: 0 0 15px var(--neon); transform: scale(1.02); }
+input, textarea { width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: white; border-radius: 8px; margin-bottom: 15px; outline: none; }
+input:focus { border-color: var(--neon); }
